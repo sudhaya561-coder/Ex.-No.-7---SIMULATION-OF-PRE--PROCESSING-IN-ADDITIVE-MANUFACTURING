@@ -1,9 +1,9 @@
 # Ex. No.  - SIMULATION OF PRE PROCESSING IN ADDITIVE MANUFACTURING
 ### DATE: 03-12-2026
 ### name : UDHAYA S
-### REG NO : 21225230287<img width="1920" height="1080" alt="Screenshot 2026-12-02 083652" src="https://github.com/user-attachments/assets/ac8f2c19-a1f7-4252-846f-65061b215a67" />
+### REG NO : 21225230287
 
-#
+
 ## AIM:
 ### To simulate the Pre Processing for 3D printing.
 
